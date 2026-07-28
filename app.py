@@ -26,12 +26,12 @@ if not GOOGLE_API_KEY or not GROQ_API_KEY:
 
 gemini_llm = ChatGoogleGenerativeAI(
     model="gemini-1.5-flash",
-    google_api_key=GOOGLE_API_KEY
+    google_api_key="AQ.Ab8RN6IAAAPCkt4gxRh1QmUNDF4ZToCzKmht1a4ZbyLHKZ_ddg"
 )
 
 groq_llm = ChatGroq(
     model="qwen-2.5-coder-32b-instruct",
-    api_key=GROQ_API_KEY
+    api_key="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"
 )
 
 # step 5: Agent Creation
